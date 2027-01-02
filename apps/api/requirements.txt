@@ -18,7 +18,7 @@ requests==2.33.0
 # Storage / uploads / images
 boto3==1.43.122  # recent botocore no longer caps urllib3<1.27 for Python<3.10, which made osv-scanner see a urllib3 conflict
 python-multipart==0.0.31
-Pillow==13.0.0
+Pillow==13.1.0  # GHSA-rr9w-vmjp-9cg9 / CVE-2026-137940
 psycopg2-binary==2.9.9
 
 # Security pins for transitive dependencies (critical advisories)
