@@ -6,7 +6,7 @@ python-multipart>=0.0.31
 sqlalchemy>=2.0
 psycopg2-binary>=2.9
 qrcode[pil]>=7.4
-pillow>=10.0
+pillow>=13.1.0  # GHSA-rr9w-vmjp-9cg9 / CVE-2026-137940
 reportlab>=4.0
 replicate>=0.25
 
